@@ -1,5 +1,4 @@
-# 🔒 Erasmo Prosciutto
-### Cloud Security Architect ☁️ | MSc Student in Computer Science - Cybersecurity @UniSA👨🏻‍💻
+### Computer Scientist & Cloud Security Architect 👨🏻‍💻 | ☁️
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36D1DC&background=00000000&center=true&vCenter=true&width=1000&lines=A+system's+security+is+only+as+strong+as+its+weakest+link.;Security+is+not+a+product,+but+a+process.;Security+is+always+excessive+until+it+is+not+enough.;A+safe+computer+is+a+switched-off+computer.+And+yet..." alt="Typing SVG" />
@@ -9,20 +8,17 @@
     <a href="https://www.linkedin.com/in/erasmo-prosciutto">
         <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
-    <a href="mailto:erasmo.prosciutto@gmail.com">
-        <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 whoami
+Someone who likes to think outside the box, and to design and engineer things from a ‘security by design’ perspective. 
+My main interests range from secure coding, security solution design and architecture, to penetration testing and threat modelling.
 
-Passionate Computer Scientist specializing in **Cybersecurity** and working in the field of **Cloud Security** as a **Cybersecurity Architect**. 
+Currently pursuing advanced studies in Computer Science focusing on topics like Data Security, IoT Security, Cryptography, Network Security, Advanced Databases, Secure Software Development, Digital Forensics and Ethical Hacking.
 
-Currently pursuing advanced studies in Computer Science at the **University of Salerno** focusing on topics like Data Security, IoT Security, Cryptography, Network Security, Advanced Databases, Secure Software Development, Digital Forensics and Ethical Hacking.
-
-I recently completed the UniNA Cyberhackademy program, a practical academy focused on ethical hacking. It's born from the collaboration between the University of Naples Federico II and several partners from the corporate world such as Accenture Security, Trend Micro, Google Cloud Security and the National Cybersecurity Agency (ACN).
+Graduated at the UniNA Cyberhackademy program, a practical academy focused on ethical hacking. 
 
 
 ### 🎓 Academic & Research Highlights
@@ -37,7 +33,7 @@ I recently completed the UniNA Cyberhackademy program, a practical academy focus
 
 ## 📚 Notable Publications
 
-I actively contribute to the scientific community with research focused on **WebGIS reliability**, **Vehicular Networks (VANETs)**, and **Smart Systems**.
+For a while, I made my own small contribution to scientific research, on topics such as: **WebGIS reliability**, **Vehicular Networks (VANETs)**, and **Smart Systems**.
 
 | Year | Research Paper & Topic | Venue / Conference | Link |
 | :---: | :--- | :--- | :---: |
